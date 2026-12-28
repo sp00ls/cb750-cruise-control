@@ -1,0 +1,7 @@
+/build/
+/cmake-build-*/
+/sdkconfig
+/sdkconfig.old
+/.idea/
+/.venv/
+__pycache__/
